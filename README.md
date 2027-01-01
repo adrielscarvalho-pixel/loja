@@ -6,7 +6,7 @@ Site da Boutique Claudia — moda feminina e cama, mesa e banho em Duque de Caxi
 - Instagram: https://www.instagram.com/boutique_claudiastore
 - WhatsApp: (21) 99052-3814
 - Endereço: Av. Cruzeiro do Sul, 195, Duque de Caxias - RJ
-- Horário: segunda a sábado, 9h às 18h
+- Horário: segunda a sábado, 9h às 19h
 
 ## Como funciona
 
